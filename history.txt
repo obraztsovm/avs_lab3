@@ -1,0 +1,27 @@
+*   e2a22b9 Merge branch 'server_last' into release
+|\  
+| * f2105a5 add config.txt 5
+| * 0dc66f7 add config.txt 4
+| * a54e75b add config.txt 3
+* |   9457c94 merge feature2 into main
+|\ \  
+| * | a423e5b feature2 change
+* | |   cbc4e45 merge feature1 into main
+|\ \ \  
+| |_|/  
+|/| |   
+| * | b34540d feature1 change
+| |/  
+* | 3476bbc task5
+| | * 95d2c6d task3
+| |/  
+| | * f40ba03 task2
+| | * 9d8f609 task1
+| |/  
+| * 4b2e33f add config.txt 5
+| * 5de1b66 add config.txt 4
+| * cfb22ea add config.txt 3
+|/  
+* 416e381 add config.txt 2
+* c58c1b6 add config.txt 1
+* e50433d init
